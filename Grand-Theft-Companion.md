@@ -1,5 +1,3 @@
-# Grand Theft Companion
-
 **GTC** puts a live GTA IV HUD on the AYN Thor's bottom screen while the game plays on the top screen.
 
 It shows your money, health, armour, wanted level, weapon and ammo, vehicle speed and engine health, and the radio station. The bottom screen is also a controller: while you're driving, tap a station to change the radio.
